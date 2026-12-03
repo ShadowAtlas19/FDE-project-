@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Database · RoadSense</title>
+<link rel="stylesheet" href="css/styles.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body data-page="database">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="header-inner"><a class="brand" href="index.html"><span class="logo" aria-hidden="true"></span>RoadSense</a><nav aria-label="Main navigation"><a href="index.html" >Overview</a><a href="analysis.html" >Explore</a><a href="database.html" aria-current=page>Database</a></nav><span class="source-label"><i></i> MoRTH · 2019–2023</span></div></header>
+<main id="main">
+<section class="page-head"><span class="eyebrow green">DATA MODEL</span><h1>Database</h1><p>Inspect the normalized schema and results from six SQL queries.</p></section>
+<section class="panel"><div class="panel-top"><div><h2>Entity relationship diagram</h2><p>Each summary links its counts to a reporting year and, where applicable, one dimension.</p></div><a class="button" href="db/roadsense.sqlite" download>Download SQLite</a></div>
+<details class="diagram" open><summary>Show or hide the diagram</summary><a href="assets/er.png"><img src="assets/er.png" alt="Reporting Year links to National, Regional, Violation and Road Summary. Region, Violation and Road Type also link to their respective summary tables."></a></details></section>
+<section class="panel"><div class="panel-top"><div><h2>SQL demonstrations</h2><p>Results use the included database snapshot.</p></div><a class="button" href="db/queries.sql" download>Download queries</a></div><div id="queries"></div></section>
+</main>
+<footer><span>Shahnawaz Shaikh · SCFU125088</span><a href="https://morth.gov.in/backend/documents/uploaded/Road-Accident-in-India-2023-Publications.pdf">MoRTH source report ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore · RoadSense</title>
+<link rel="stylesheet" href="css/styles.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body data-page="analysis">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="header-inner"><a class="brand" href="index.html"><span class="logo" aria-hidden="true"></span>RoadSense</a><nav aria-label="Main navigation"><a href="index.html" >Overview</a><a href="analysis.html" aria-current=page>Explore</a><a href="database.html" >Database</a></nav><span class="source-label"><i></i> MoRTH · 2019–2023</span></div></header>
+<main id="main">
+<section class="page-head"><span class="eyebrow green">ROAD ACCIDENT DATA</span><h1>Explore the data</h1><p>Compare 36 states and union territories. Switch to deaths per 100 crashes to see where reported accidents were more severe.</p></section>
+<section class="panel" id="regions">
+  <div class="panel-top"><div><h2>State and union territory rankings</h2><p>Sorted by the selected measure, highest first.</p></div><button class="button" id="download" type="button">Download CSV</button></div>
+  <div class="filters">
+    <label class="control">Year <select id="region-year"></select></label>
+    <label class="control">Rank by <select id="metric"><option value="accidents">Accidents</option><option value="fatalities">Fatalities</option><option value="severity">Deaths per 100 crashes</option></select></label>
+    <label class="control">Region type <select id="kind"><option value="">All regions</option><option>State</option><option>Union territory</option></select></label>
+  </div>
+  <p id="ranking-note" role="status"></p><div id="ranking" class="bars"></div>
+  <details><summary>See matching regions and counts</summary><div class="table-scroll"><table><thead><tr><th scope="col">Region</th><th scope="col">Accidents</th><th scope="col">Fatalities</th><th scope="col">Deaths per 100</th></tr></thead><tbody id="region-rows"></tbody></table></div></details>
+</section>
+<div class="overview-grid">
+  <section class="panel" id="violations"><div class="panel-top"><div><h2>Reported traffic violations</h2><p>Share of reported accidents, all India</p></div><label class="control">Year <select id="violation-year"></select></label></div><div id="violation-chart" class="bars"></div></section>
+  <section class="panel" id="road-types"><div class="panel-top"><div><h2>Severity by road category</h2><p>Deaths per 100 reported accidents, India 2023</p></div></div><div id="road-chart" class="bars"></div><p class="note">These categories describe road types. Segment-level hotspot analysis needs location-level crash records.</p></section>
+</div>
+</main>
+<footer><span>Shahnawaz Shaikh · SCFU125088</span><a href="https://morth.gov.in/backend/documents/uploaded/Road-Accident-in-India-2023-Publications.pdf">MoRTH source report ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · RoadSense</title>
+<link rel="stylesheet" href="css/styles.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body data-page="index">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="header-inner"><a class="brand" href="index.html"><span class="logo" aria-hidden="true"></span>RoadSense</a><nav aria-label="Main navigation"><a href="index.html" aria-current=page>Overview</a><a href="analysis.html" >Explore</a><a href="database.html" >Database</a></nav><span class="source-label"><i></i> MoRTH · 2019–2023</span></div></header>
+<main id="main">
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">INDIA · ROAD SAFETY</span>
+    <h1>Road accident<br>analysis</h1>
+    <p>Explore where crashes are reported, how severe they are, and which traffic violations appear most often.</p>
+    <a class="button primary" href="analysis.html">Explore the data <b aria-hidden="true">↗</b></a>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="car"></div><div class="car second"></div><div class="lanes"></div></div>
+</section>
+<div class="section-top"><div><span class="eyebrow green">NATIONAL TOTALS</span><h2>India at a glance</h2></div><label class="control">Year <select id="overview-year"></select></label></div>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<section class="overview-grid">
+  <article class="panel"><div class="panel-top"><div><h2>Accidents by year</h2><p>Reported counts across India</p></div></div><div id="trend" class="trend"></div></article>
+  <article class="panel focus"><span class="eyebrow">RECORDED VIOLATIONS · 2023</span><strong>68.4<span>%</span></strong><h2>Over-speeding</h2><p>MoRTH classified 3,28,727 reported accidents under over-speeding.</p><a href="analysis.html#violations">See violation categories →</a></article>
+</section>
+</main>
+<footer><span>Shahnawaz Shaikh · SCFU125088</span><a href="https://morth.gov.in/backend/documents/uploaded/Road-Accident-in-India-2023-Publications.pdf">MoRTH source report ↗</a></footer>
+</body>
+</html>
